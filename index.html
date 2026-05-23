@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sterling &amp; Associates — Premier Corporate Law Firm</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230b1320'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='20' font-weight='bold' fill='%23c9a84c'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230b1320'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='20' font-weight='bold' fill='%23c9a84c'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══ PRELOADER ═══ -->
+  <div id="preloader">
+    <div class="preloader-ring">
+      <span class="preloader-logo">S&amp;A</span>
+    </div>
+    <div class="preloader-sub">Sterling &amp; Associates</div>
+  </div>
+
+  <!-- ═══ CUSTOM CURSOR ═══ -->
+  <div class="custom-cursor" id="customCursor"></div>
+
+  <!-- ═══ HEADER ═══ -->
+  <header id="header">
+    <div class="container">
+      <a href="#hero" class="logo">Sterling<span> &amp; Associates</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" data-section="about">About</a></li>
+        <li><a href="#practice" data-section="practice">Practice Areas</a></li>
+        <li><a href="#team" data-section="team">Team</a></li>
+        <li><a href="#results" data-section="results">Results</a></li>
+        <li><a href="#blog" data-section="blog">Blog</a></li>
+        <li><a href="#contact" data-section="contact">Contact</a></li>
+        <li><a href="#faq" data-section="faq">FAQ</a></li>
+        <li><a href="#contact" class="nav-cta">Book Consultation</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <div class="particles">
+      <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+      <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+      <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+    <div class="container">
+      <div class="hero-badge">Free First Consultation</div>
+      <h1>Protecting Your Business.<br><em>Every Contract. Every Decision. Every Stage.</em></h1>
+      <p>From startup contracts to corporate disputes — we give founders and businesses the legal protection they deserve.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">Book a Consultation</a>
+        <a href="#practice" class="btn btn-outline">View Our Services</a>
+      </div>
+      <div class="trust-bar">
+        <span>⭐ 200+ Cases Won</span>
+        <span class="trust-divider"></span>
+        <span>🏛 25 Years Experience</span>
+        <span class="trust-divider"></span>
+        <span>📞 Free Consultation</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&h=750&fit=crop&crop=face&auto=format" alt="James Sterling" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+        </div>
+        <div class="about-text fade-up">
+          <div class="section-label">About the Firm</div>
+          <h2 class="section-title">Decades of Experience, a Lifetime of Advocacy</h2>
+          <p>Founded by James Sterling, our firm has spent over twenty-five years navigating the most complex corporate legal landscapes. From Fortune 500 boardrooms to emerging startups, we provide counsel that is as strategic as it is sound.</p>
+          <p>A graduate of Harvard Law School and a former federal prosecutor, James brings a rare combination of courtroom tenacity and transactional sophistication to every engagement.</p>
+          <div class="about-stats">
+            <div class="about-stat"><h3>25+</h3><p>Years Experience</p></div>
+            <div class="about-stat"><h3>2,000+</h3><p>Cases Won</p></div>
+            <div class="about-stat"><h3>98%</h3><p>Success Rate</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PRACTICE AREAS ═══ -->
+  <section id="practice">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">What We Do</div>
+        <h2 class="section-title">Practice Areas</h2>
+        <p class="section-desc">Comprehensive legal services tailored to protect your business, your people, and your future.</p>
+      </div>
+      <div class="practice-carousel" id="practiceCarousel">
+        <div class="practice-track" id="practiceTrack">
+          <div class="service-card fade-up">
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+            <h3>Corporate Law</h3>
+            <p>Entity formation, governance, compliance, and strategic corporate structuring.</p>
+          </div>
+          <div class="service-card fade-up">
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+            <h3>Contract Disputes</h3>
+            <p>Breach of contract, negotiation, mediation, and litigation representation.</p>
+          </div>
+          <div class="service-card fade-up">
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+            <h3>Employment Law</h3>
+            <p>Workplace policies, discrimination, wage disputes, and executive agreements.</p>
+          </div>
+          <div class="service-card fade-up">
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></div>
+            <h3>Business Litigation</h3>
+            <p>High-stakes commercial disputes, shareholder actions, and trial advocacy.</p>
+          </div>
+          <div class="service-card fade-up">
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <h3>Risk Management</h3>
+            <p>Regulatory compliance, internal audits, and proactive liability mitigation.</p>
+          </div>
+          <div class="service-card fade-up">
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <h3>Corporate Governance</h3>
+            <p>Board advisory, fiduciary duties, ethics frameworks, and shareholder relations.</p>
+          </div>
+        </div>
+        <div class="practice-progress" id="practiceProgressBar"><span></span></div>
+        <div class="practice-dots" id="practiceDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ WHY CHOOSE US ═══ -->
+  <section id="why">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Why Choose Us</div>
+        <h2 class="section-title">Built on Trust, Proven by Results</h2>
+      </div>
+      <div class="why-carousel" id="whyCarousel">
+        <div class="why-track" id="whyTrack">
+          <div class="why-card fade-up">
+            <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <h3 class="counter" data-target="25">0</h3>
+            <p>Years of Experience</p>
+          </div>
+          <div class="why-card fade-up">
+            <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="16" x2="16" y2="16"/></svg></div>
+            <h3 class="counter" data-target="2000">0</h3>
+            <p>Cases Handled</p>
+          </div>
+          <div class="why-card fade-up">
+            <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <h3 class="counter" data-target="98">0</h3>
+            <p>Client Satisfaction</p>
+          </div>
+          <div class="why-card fade-up">
+            <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <h3>Free</h3>
+            <p>Initial Consultation</p>
+          </div>
+        </div>
+        <div class="why-progress" id="whyProgressBar"><span></span></div>
+        <div class="why-dots" id="whyDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TEAM ═══ -->
+  <section id="team">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Our Team</div>
+        <h2 class="section-title">Experienced Legal Professionals</h2>
+        <p class="section-desc">A dedicated team of attorneys committed to excellence in every case.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card fade-up">
+          <div class="team-photo">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&crop=face&auto=format" alt="James Sterling" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+          </div>
+          <div class="team-info">
+            <h3>James Sterling</h3>
+            <p class="role">Founding Partner</p>
+          </div>
+          <a href="#" class="team-link">
+            <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            View Profile
+          </a>
+        </div>
+        <div class="team-card fade-up">
+          <div class="team-photo">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face&auto=format" alt="Sarah Mitchell" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+          </div>
+          <div class="team-info">
+            <h3>Sarah Mitchell</h3>
+            <p class="role">Senior Partner, Litigation</p>
+          </div>
+          <a href="#" class="team-link">
+            <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            View Profile
+          </a>
+        </div>
+        <div class="team-card fade-up">
+          <div class="team-photo">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face&auto=format" alt="David Chen" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+          </div>
+          <div class="team-info">
+            <h3>David Chen</h3>
+            <p class="role">Partner, Corporate Law</p>
+          </div>
+          <a href="#" class="team-link">
+            <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            View Profile
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Testimonials</div>
+        <h2 class="section-title">What Our Clients Say</h2>
+      </div>
+      <div class="testimonial-carousel" id="testimonialCarousel">
+        <div class="testimonial-grid" id="testimonialGrid">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"Sterling &amp; Associates handled our complex merger with extraordinary care. Their attention to detail and strategic foresight saved us millions."</blockquote>
+            <cite><strong>Michael Reynolds</strong><span>CEO, Reynolds Global</span></cite>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"James Sterling is a brilliant litigator. He turned a seemingly impossible case around and delivered a result we never thought possible."</blockquote>
+            <cite><strong>Elena Torres</strong><span>Founder, Torres Innovations</span></cite>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"The entire team is responsive, sharp, and genuinely cares about their clients. I recommend them without reservation."</blockquote>
+            <cite><strong>Robert Kim</strong><span>General Counsel, Apex Industries</span></cite>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"Outstanding legal counsel during our IPO process. Sterling &amp; Associates guided us through every regulatory hurdle with expertise and grace."</blockquote>
+            <cite><strong>Amanda Foster</strong><span>CFO, Nexus Technologies</span></cite>
+          </div>
+        </div>
+        <div class="testimonial-progress"><div class="testimonial-progress-bar" id="progressBar"></div></div>
+        <div class="testimonial-dots" id="testimonialDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CASE RESULTS ═══ -->
+  <section id="results">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Case Results</div>
+        <h2 class="section-title">Notable Outcomes</h2>
+      </div>
+      <div class="results-carousel" id="resultsCarousel">
+        <div class="results-track" id="resultsTrack">
+          <div class="result-card fade-up">
+            <div class="result-number">$42M</div>
+            <h3>Shareholder Dispute</h3>
+            <p>Secured landmark verdict for minority shareholders in a precedent-setting corporate fraud case.</p>
+          </div>
+          <div class="result-card fade-up">
+            <div class="result-number">$18M</div>
+            <h3>Contract Breach</h3>
+            <p>Successfully litigated a complex supply chain contract dispute resulting in full damages plus costs.</p>
+          </div>
+          <div class="result-card fade-up">
+            <div class="result-number">Dismissed</div>
+            <h3>Employment Class Action</h3>
+            <p>Obtained complete dismissal of a multi-plaintiff employment discrimination suit before trial.</p>
+          </div>
+        </div>
+        <div class="results-progress" id="resultsProgressBar"><span></span></div>
+        <div class="results-dots" id="resultsDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ BLOG ═══ -->
+  <section id="blog">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Insights</div>
+        <h2 class="section-title">From Our Blog</h2>
+        <p class="section-desc">Legal analysis, industry news, and thought leadership from our attorneys.</p>
+      </div>
+      <div class="blog-grid">
+        <div class="blog-card fade-up" data-blog="0">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=400&h=225&fit=crop&auto=format" alt="SEC" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+          </div>
+          <div class="blog-info">
+            <div class="blog-date">May 12, 2026</div>
+            <h3>Navigating SEC Regulatory Changes in 2026</h3>
+            <p>An in-depth analysis of the latest SEC regulatory reforms and what they mean for corporate compliance departments.</p>
+            <button class="blog-link">Read More →</button>
+          </div>
+        </div>
+        <div class="blog-card fade-up" data-blog="1">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=400&h=225&fit=crop&auto=format" alt="Contract" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+          </div>
+          <div class="blog-info">
+            <div class="blog-date">April 28, 2026</div>
+            <h3>Top 5 Contract Pitfalls Every Startup Should Avoid</h3>
+            <p>Common contractual mistakes that cost emerging companies millions — and how to structure agreements properly.</p>
+            <button class="blog-link">Read More →</button>
+          </div>
+        </div>
+        <div class="blog-card fade-up" data-blog="2">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400&h=225&fit=crop&auto=format" alt="ESG" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+          </div>
+          <div class="blog-info">
+            <div class="blog-date">April 10, 2026</div>
+            <h3>The Rise of ESG Litigation: What Boards Need to Know</h3>
+            <p>Environmental, social, and governance claims are on the rise. We break down the legal exposure and risk mitigation strategies.</p>
+            <button class="blog-link">Read More →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ BLOG MODAL ═══ -->
+  <div class="blog-modal" id="blogModal">
+    <div class="blog-modal-overlay" id="blogModalOverlay"></div>
+    <div class="blog-modal-content" id="blogModalContent">
+      <button class="blog-modal-close" id="blogModalClose">✕</button>
+      <div id="blogModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Get in Touch</div>
+        <h2 class="section-title">Book a Consultation</h2>
+        <p class="section-desc">Ready to discuss your legal needs? Fill out the form and we'll be in touch within 24 hours.</p>
+      </div>
+      <div class="contact-grid">
+        <form class="fade-up" id="consultForm">
+          <div class="form-group" data-field="name">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="John Doe" required>
+            <span class="form-valid-icon">✓</span>
+            <div class="form-error" id="nameError">Please enter your full name</div>
+          </div>
+          <div class="form-group" data-field="email">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="john@example.com" required>
+            <span class="form-valid-icon">✓</span>
+            <div class="form-error" id="emailError">Please enter a valid email address</div>
+          </div>
+          <div class="form-group" data-field="phone">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+1 (555) 000-0000" required>
+            <span class="form-valid-icon">✓</span>
+            <div class="form-error" id="phoneError">Please enter your phone number</div>
+          </div>
+          <div class="form-group" data-field="matter">
+            <label for="matter">Legal Matter Type</label>
+            <select id="matter" required>
+              <option value="">Select a matter type</option>
+              <option>Corporate Law</option>
+              <option>Contract Disputes</option>
+              <option>Employment Law</option>
+              <option>Business Litigation</option>
+              <option>Risk Management</option>
+              <option>Corporate Governance</option>
+              <option>Other</option>
+            </select>
+            <span class="form-valid-icon">✓</span>
+            <div class="form-error" id="matterError">Please select a matter type</div>
+          </div>
+          <div class="form-group" data-field="message">
+            <label for="message">Tell Us About Your Case</label>
+            <textarea id="message" placeholder="Briefly describe your legal matter..." required></textarea>
+            <span class="form-valid-icon">✓</span>
+            <div class="form-error" id="messageError">Please describe your legal matter</div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Submit Consultation Request</button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <h4>Thank You!</h4>
+          <p>Your consultation request has been received. We'll be in touch within 24 hours.</p>
+        </div>
+        <div class="contact-info fade-up">
+          <h3>Our Office</h3>
+          <div class="contact-detail">
+            <h4>Address</h4>
+            <p>200 Park Avenue, Suite 2500<br>New York, NY 10166</p>
+          </div>
+          <div class="contact-detail">
+            <h4>Phone</h4>
+            <p><strong>+1 (212) 555-0198</strong></p>
+          </div>
+          <div class="contact-detail">
+            <h4>Email</h4>
+            <p><strong>consult@sterlingassociates.com</strong></p>
+          </div>
+          <div class="contact-detail">
+            <h4>Hours</h4>
+            <p>Mon – Fri: 8:00 AM – 7:00 PM<br>Weekend appointments available</p>
+          </div>
+          <div class="contact-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.142899983468!2d-73.97884968459413!3d40.75449997932709!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258fb5817df87%3A0x9d1917e76b27c6b7!2s200%20Park%20Ave%2C%20New%20York%2C%20NY%2010166!5e0!3m2!1sen!2sus!4v1680000000000" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Office Location"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FAQ ═══ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">FAQ</div>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item fade-up">
+          <button class="faq-question">What types of corporate law do you practice? <span class="icon">+</span></button>
+          <div class="faq-answer"><p>We cover the full spectrum of corporate law including entity formation, mergers &amp; acquisitions, corporate governance, securities law, compliance, and shareholder disputes. Our firm represents both public and private companies across multiple industries.</p></div>
+        </div>
+        <div class="faq-item fade-up">
+          <button class="faq-question">How do I schedule a consultation? <span class="icon">+</span></button>
+          <div class="faq-answer"><p>You can book a consultation by filling out the contact form on this page, calling our office directly, or sending an email. We typically respond within 24 hours and offer both virtual and in-person meetings.</p></div>
+        </div>
+        <div class="faq-item fade-up">
+          <button class="faq-question">What are your legal fees and billing structure? <span class="icon">+</span></button>
+          <div class="faq-answer"><p>We offer flexible billing arrangements including hourly rates, flat fees for routine matters, and contingency fee structures where appropriate. Your initial consultation is complimentary and we provide transparent pricing upfront.</p></div>
+        </div>
+        <div class="faq-item fade-up">
+          <button class="faq-question">How long does a typical corporate case take? <span class="icon">+</span></button>
+          <div class="faq-answer"><p>Case timelines vary significantly depending on complexity. Simple contract negotiations may resolve in weeks, while complex litigation can span 12–24 months. We provide realistic timelines during your initial consultation.</p></div>
+        </div>
+        <div class="faq-item fade-up">
+          <button class="faq-question">Do you represent international clients? <span class="icon">+</span></button>
+          <div class="faq-answer"><p>Yes, we have extensive experience advising international corporations and foreign entities doing business in the United States. Our team is well-versed in cross-border transactions, international arbitration, and global regulatory compliance.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-top-row">
+          <div class="footer-brand">
+            <a href="#hero" class="logo">Sterling<span> &amp; Associates</span></a>
+            <p>Premier corporate law firm delivering strategic legal counsel to businesses worldwide. Integrity, excellence, results.</p>
+          </div>
+        </div>
+        <div class="footer-bottom-row">
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#practice">Practice Areas</a></li>
+              <li><a href="#team">Team</a></li>
+              <li><a href="#results">Results</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#practice">Corporate Law</a></li>
+              <li><a href="#practice">Litigation</a></li>
+              <li><a href="#practice">Employment Law</a></li>
+              <li><a href="#practice">Risk Management</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <div class="footer-social">
+              <a href="#" aria-label="LinkedIn">in</a>
+              <a href="#" aria-label="Twitter">X</a>
+              <a href="#" aria-label="Facebook">f</a>
+              <a href="#" aria-label="Instagram">ig</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Sterling &amp; Associates. All rights reserved. Attorney advertising.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ WHATSAPP FLOAT ═══ -->
+  <a href="https://wa.me/12125550198" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- ═══ MOBILE STICKY CTA ═══ -->
+  <div class="mobile-cta" id="mobileCta">
+    <div class="container">
+      <a href="tel:+12125550198" class="btn btn-outline">📞 Call Now</a>
+      <a href="#contact" class="btn btn-primary">Book Consultation</a>
+    </div>
+  </div>
+
+  <!-- ═══ COOKIE BANNER ═══ -->
+  <div class="cookie-banner" id="cookieBanner">
+    <p>We use cookies to enhance your experience.</p>
+    <div class="cookie-buttons">
+      <button class="btn btn-outline" id="cookieDecline">Decline</button>
+      <button class="btn btn-primary" id="cookieAccept">Accept</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
